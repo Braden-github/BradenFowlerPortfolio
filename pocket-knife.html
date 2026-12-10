@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Braden — Pocket Knife Prop</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#111214}
+a{color:#F2A33A}a:hover{color:#FFC170}
+.ph{background:#1B1D21;border:1px dashed #3A3D44;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#9A9FA8;font-size:13px;text-align:center;padding:12px;box-sizing:border-box}
+.img{width:100%;height:auto;display:block;border-radius:10px;background:#1B1D21}
+.cover{width:100%;display:block;border-radius:10px;object-fit:cover;background:#1B1D21}
+.sec{display:flex;flex-direction:column;gap:16px}
+.h2{margin:0;font-family:'Space Grotesk',sans-serif;font-size:28px}
+.why{margin:0;color:#A4A8B0;font-size:15px;line-height:1.6;max-width:720px}
+.cap{margin:0;font-size:13px;color:#9A9FA8}
+.spec{background:#17181C;padding:18px;display:flex;flex-direction:column;gap:6px}
+.maps{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+</style>
+</head>
+<body>
+<div style="background: #111214; color: #ECEDEF; font-family: Inter, system-ui, sans-serif; min-height: 100vh">
+
+<header style="border-bottom: 1px solid #24262B">
+<nav style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="index.html" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #ECEDEF; text-decoration: none">BRADEN FOWLER</a>
+<a href="index.html" style="color: #C9CCD2; text-decoration: none; font-size: 15px">← Back to all Art</a>
+</nav>
+</header>
+
+<main style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 80px; display: flex; flex-direction: column; gap: 72px">
+
+<section class="sec">
+<p style="margin: 0; font-size: 14px; color: #9A9FA8">Art / Props</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 52px; line-height: 1.05">Pocket Knife</h1>
+<p class="why" style="font-size: 17px">A game-ready folding knife: a steel blade and liner with engraved branding, and a burl-wood grip, split across two texture sets.</p>
+<img class="img" src="assets/hero-3.jpg" alt="The pocket knife open, shown from the side on a black background" style="margin-top: 8px">
+</section>
+
+<section class="sec">
+<h2 class="h2">Technical specs</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1px; background: #2A2D33; border: 1px solid #2A2D33; border-radius: 12px; overflow: hidden">
+<div class="spec"><span class="cap">Triangles</span><span style="font-size: 22px; font-weight: 600">7,202</span></div>
+<div class="spec"><span class="cap">Texture sets × resolution</span><span style="font-size: 22px; font-weight: 600">2 × 4096²</span></div>
+<div class="spec"><span class="cap">Texel density</span><span style="font-size: 22px; font-weight: 600">1.48 px/cm</span></div>
+<div class="spec"><span class="cap">Engine / renderer</span><span style="font-size: 22px; font-weight: 600">Unreal Engine 5</span></div>
+<div class="spec"><span class="cap">Pipeline</span><span style="font-size: 22px; font-weight: 600">Maya → Substance Painter → UE5</span></div>
+<div class="spec"><span class="cap">Time spent</span><span style="font-size: 22px; font-weight: 600">20 hours</span></div>
+</div>
+</section>
+
+<section class="sec">
+<h2 class="h2">High poly → low poly</h2>
+<p class="why">Bevels, screws and the blade grind are modeled in the high poly, and the low poly keeps the silhouette with far fewer edges. The detail is baked into the normal maps below.</p>
+<img class="img" src="assets/wireframe.jpg" alt="The knife three times, stacked: smooth grey high poly, high poly wireframe, and the simpler low poly wireframe">
+<p class="cap">Top to bottom: high poly (clay), high poly wireframe, low poly wireframe</p>
+</section>
+
+<section class="sec">
+<h2 class="h2">UV layout</h2>
+<p class="why">Two UV sets: one for the blade and hardware, one for the grip scales and liner.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px">
+<div class="sec" style="gap: 8px"><img class="img" src="assets/uv-blade.jpg" alt="UV layout for the blade texture set" style="aspect-ratio: 1 / 1"><p class="cap">Blade set</p></div>
+<div class="sec" style="gap: 8px"><img class="img" src="assets/uv-grip.jpg" alt="UV layout for the grip texture set" style="aspect-ratio: 1 / 1"><p class="cap">Grip set</p></div>
+</div>
+</section>
+
+<section class="sec">
+<h2 class="h2">Texture maps (PBR)</h2>
+<p class="why">Each map shown on its own, for both texture sets.</p>
+<p style="margin: 8px 0 0; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #9A9FA8">Blade</p>
+<div class="maps">
+<div class="sec" style="gap: 8px"><img class="img" src="assets/blade-albedo.jpg" alt="Blade albedo map" style="aspect-ratio: 1 / 1"><p class="cap">Albedo</p></div>
+<div class="sec" style="gap: 8px"><img class="img" src="assets/blade-normal.jpg" alt="Blade normal map" style="aspect-ratio: 1 / 1"><p class="cap">Normal</p></div>
+<div class="sec" style="gap: 8px"><img class="img" src="assets/blade-roughness.jpg" alt="Blade roughness map" style="aspect-ratio: 1 / 1"><p class="cap">Roughness</p></div>
+<div class="sec" style="gap: 8px"><img class="img" src="assets/blade-metallic.jpg" alt="Blade metallic map" style="aspect-ratio: 1 / 1"><p class="cap">Metallic</p></div>
+<div class="sec" style="gap: 8px"><img class="img" src="assets/blade-ao.jpg" alt="Blade ambient occlusion map" style="aspect-ratio: 1 / 1"><p class="cap">Ambient occlusion</p></div>
+</div>
+<p style="margin: 16px 0 0; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #9A9FA8">Grip</p>
+<div class="maps">
+<div class="sec" style="gap: 8px"><img class="img" src="assets/grip-albedo.jpg" alt="Grip albedo map" style="aspect-ratio: 1 / 1"><p class="cap">Albedo</p></div>
+<div class="sec" style="gap: 8px"><img class="img" src="assets/grip-normal.jpg" alt="Grip normal map" style="aspect-ratio: 1 / 1"><p class="cap">Normal</p></div>
+<div class="sec" style="gap: 8px"><img class="img" src="assets/grip-roughness.jpg" alt="Grip roughness map" style="aspect-ratio: 1 / 1"><p class="cap">Roughness</p></div>
+<div class="sec" style="gap: 8px"><img class="img" src="assets/grip-metallic.jpg" alt="Grip metallic map" style="aspect-ratio: 1 / 1"><p class="cap">Metallic</p></div>
+<div class="sec" style="gap: 8px"><img class="img" src="assets/grip-ao.jpg" alt="Grip ambient occlusion map" style="aspect-ratio: 1 / 1"><p class="cap">Ambient occlusion</p></div>
+</div>
+</section>
+
+<section class="sec">
+<h2 class="h2">Final renders</h2>
+<img class="img" src="assets/render1.jpg" alt="Render of the knife blade and pivot resting on a rock">
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px">
+<img class="cover" src="assets/render2-3.jpg" alt="Close-up render of the knife pivot and liner lock" style="aspect-ratio: 16 / 9">
+<img class="cover" src="assets/render3-2.jpg" alt="Close-up render of the burl wood grip with screws" style="aspect-ratio: 16 / 9">
+<img class="cover" src="assets/detail2.jpg" alt="Studio render of the liner and lock bar on a black background" style="aspect-ratio: 4 / 3">
+<img class="cover" src="assets/detail1.jpg" alt="Close-up of the knife pivot and liner showing baked bevels and screw detail" style="aspect-ratio: 4 / 3">
+</div>
+</section>
+
+<section class="sec">
+<h2 class="h2">Process &amp; reflection</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div class="ph" style="flex: 1 1 380px; aspect-ratio: 16 / 10">REFERENCE BOARD</div>
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 14px; font-size: 15px; line-height: 1.6; color: #C9CCD2">
+<p style="margin: 0"><strong style="color: #ECEDEF">Goal:</strong> Learn hard-surface modeling.</p>
+<p style="margin: 0"><strong style="color: #ECEDEF">Hardest problem:</strong> Learning new techniques to create the shapes I wanted for the grip and blade while keeping good topology.</p>
+<p style="margin: 0"><strong style="color: #ECEDEF">Feedback received:</strong> —</p>
+<p style="margin: 0"><strong style="color: #ECEDEF">Next time:</strong> Combine everything into one texture set instead of two, and push the metal textures to read as more metallic.</p>
+</div>
+</div>
+</section>
+
+<nav style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; border-top: 1px solid #24262B; padding-top: 32px">
+<a href="flashlight.html" style="text-decoration: none; color: #C9CCD2; padding: 12px 0">← Previous: Flashlight</a>
+<a href="index.html" style="text-decoration: none; font-weight: 600; padding: 12px 0">Back to all Art →</a>
+</nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Braden — Flashlight Prop</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#111214}
+a{color:#F2A33A}a:hover{color:#FFC170}
+.ph{background:#1B1D21;border:1px dashed #3A3D44;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#9A9FA8;font-size:13px;text-align:center;padding:12px;box-sizing:border-box}
+.img{width:100%;height:auto;display:block;border-radius:10px;background:#1B1D21}
+.cover{width:100%;display:block;border-radius:10px;object-fit:cover;background:#1B1D21}
+.sec{display:flex;flex-direction:column;gap:16px}
+.h2{margin:0;font-family:'Space Grotesk',sans-serif;font-size:28px}
+.why{margin:0;color:#A4A8B0;font-size:15px;line-height:1.6;max-width:720px}
+.cap{margin:0;font-size:13px;color:#9A9FA8}
+.spec{background:#17181C;padding:18px;display:flex;flex-direction:column;gap:6px}
+</style>
+</head>
+<body>
+<div style="background: #111214; color: #ECEDEF; font-family: Inter, system-ui, sans-serif; min-height: 100vh">
+
+<header style="border-bottom: 1px solid #24262B">
+<nav style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="index.html" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #ECEDEF; text-decoration: none">BRADEN FOWLER</a>
+<a href="index.html" style="color: #C9CCD2; text-decoration: none; font-size: 15px">← Back to all Art</a>
+</nav>
+</header>
+
+<main style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 80px; display: flex; flex-direction: column; gap: 72px">
+
+<section class="sec">
+<p style="margin: 0; font-size: 14px; color: #9A9FA8">Art / Props</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 52px; line-height: 1.05">Flashlight</h1>
+<p class="why" style="font-size: 17px">A game-ready hard-surface prop: a zoom-focus LED flashlight with a knurled grip, engraved markings and worn, chipped edges.</p>
+<img class="img" src="assets/hero-2.jpg" alt="Final render of the flashlight lying on a textured metal surface, lens facing the camera" style="margin-top: 8px">
+</section>
+
+<section class="sec">
+<h2 class="h2">Technical specs</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1px; background: #2A2D33; border: 1px solid #2A2D33; border-radius: 12px; overflow: hidden">
+<div class="spec"><span class="cap">Triangles</span><span style="font-size: 22px; font-weight: 600">9,259</span></div>
+<div class="spec"><span class="cap">Texture sets × resolution</span><span style="font-size: 22px; font-weight: 600">1 × 4096²</span></div>
+<div class="spec"><span class="cap">Texel density</span><span style="font-size: 22px; font-weight: 600">57.05 px/cm</span></div>
+<div class="spec"><span class="cap">Engine / renderer</span><span style="font-size: 22px; font-weight: 600">Unreal Engine 5</span></div>
+<div class="spec"><span class="cap">Pipeline</span><span style="font-size: 22px; font-weight: 600">Maya → Substance Painter → UE5</span></div>
+<div class="spec"><span class="cap">Time spent</span><span style="font-size: 22px; font-weight: 600">14 hours</span></div>
+</div>
+</section>
+
+<section class="sec">
+<h2 class="h2">Topology &amp; wireframe</h2>
+<p class="why">Low poly in clay and wireframe. Edge loops follow every ring and ridge, so the silhouette holds up without wasting triangles on flat areas.</p>
+<img class="img" src="assets/clay-wire.jpg" alt="Flashlight low poly model shown in grey clay above the same model in wireframe">
+</section>
+
+<section class="sec">
+<h2 class="h2">High poly → low poly bake</h2>
+<p class="why">The knurling and lens detail were modeled in the high poly and baked down, so the game model gets the detail for free.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px">
+<div class="sec" style="gap: 8px"><img class="cover" src="assets/high-wire.jpg" alt="Dense high poly wireframe of the flashlight head" style="aspect-ratio: 16 / 9"><p class="cap">High poly</p></div>
+<div class="sec" style="gap: 8px"><img class="cover" src="assets/high-knurl.jpg" alt="High poly wireframe of the diamond knurling pattern on the grip" style="aspect-ratio: 16 / 9"><p class="cap">High poly knurling</p></div>
+<div class="sec" style="gap: 8px"><img class="cover" src="assets/low-wire.jpg" alt="Low poly wireframe of the flashlight from the lens end" style="aspect-ratio: 16 / 9"><p class="cap">Low poly</p></div>
+<div class="sec" style="gap: 8px"><img class="cover" src="assets/render-knurl.jpg" alt="Close-up render of the knurled grip on the low poly model after baking" style="aspect-ratio: 16 / 9"><p class="cap">Baked result on the low poly</p></div>
+</div>
+</section>
+
+<section class="sec">
+<h2 class="h2">UV layout &amp; texture set</h2>
+<p class="why">Long straightened shells for the barrel, with the circular caps and lens packed into the remaining space.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px">
+<div class="sec" style="gap: 8px"><img class="img" src="assets/uv-2.jpg" alt="UV layout of the flashlight in 0 to 1 space" style="aspect-ratio: 1 / 1"><p class="cap">UV layout</p></div>
+<div class="sec" style="gap: 8px"><img class="img" src="assets/texture-sheet.jpg" alt="The flashlight's PBR texture maps arranged side by side" style="aspect-ratio: 1 / 1"><p class="cap">PBR texture maps</p></div>
+</div>
+</section>
+
+<section class="sec">
+<h2 class="h2">Final renders</h2>
+<img class="img" src="assets/render-full.jpg" alt="Full side view render of the flashlight">
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px">
+<img class="cover" src="assets/render1-3.jpg" alt="Low angle render of the flashlight barrel and zoom markings" style="aspect-ratio: 16 / 9">
+<img class="cover" src="assets/render2-2.jpg" alt="Render of the flashlight tail cap and knurled grip" style="aspect-ratio: 16 / 9">
+<img class="cover" src="assets/render-zoom.jpg" alt="Close-up of the engraved zoom markings and worn paint" style="aspect-ratio: 16 / 9">
+<img class="cover" src="assets/render-knurl2.jpg" alt="Close-up of edge wear on the knurled grip" style="aspect-ratio: 16 / 9">
+</div>
+</section>
+
+<section class="sec">
+<h2 class="h2">Process &amp; reflection</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div class="ph" style="flex: 1 1 380px; aspect-ratio: 16 / 10">REFERENCE BOARD</div>
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 14px; font-size: 15px; line-height: 1.6; color: #C9CCD2">
+<p style="margin: 0"><strong style="color: #ECEDEF">Goal:</strong> Figure out how to add transparent textures to an object.</p>
+<p style="margin: 0"><strong style="color: #ECEDEF">Hardest problem:</strong> The knurling bake, and separating the glass from the rest of the object.</p>
+<p style="margin: 0"><strong style="color: #ECEDEF">Feedback received:</strong> —</p>
+<p style="margin: 0"><strong style="color: #ECEDEF">Next time:</strong> Add more unique wear and tear by hand instead of relying only on the generators in Substance Painter.</p>
+</div>
+</div>
+</section>
+
+<nav style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; border-top: 1px solid #24262B; padding-top: 32px">
+<a href="korean-lantern.html" style="text-decoration: none; color: #C9CCD2; padding: 12px 0">← Previous: Korean Lantern</a>
+<a href="pocket-knife.html" style="text-decoration: none; font-weight: 600; padding: 12px 0">Next: Pocket Knife →</a>
+</nav>
+</main>
+</div>
+</body>
+</html>

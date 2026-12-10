@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Braden — Korean Lantern Prop</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#111214}
+a{color:#F2A33A}a:hover{color:#FFC170}
+.ph{background:#1B1D21;border:1px dashed #3A3D44;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#9A9FA8;font-size:13px;text-align:center;padding:12px;box-sizing:border-box}
+.img{width:100%;height:auto;display:block;border-radius:10px;background:#1B1D21}
+.cover{width:100%;display:block;border-radius:10px;object-fit:cover;background:#1B1D21}
+.sec{display:flex;flex-direction:column;gap:16px}
+.h2{margin:0;font-family:'Space Grotesk',sans-serif;font-size:28px}
+.why{margin:0;color:#A4A8B0;font-size:15px;line-height:1.6;max-width:720px}
+.cap{margin:0;font-size:13px;color:#9A9FA8}
+.spec{background:#17181C;padding:18px;display:flex;flex-direction:column;gap:6px}
+</style>
+</head>
+<body>
+<div style="background: #111214; color: #ECEDEF; font-family: Inter, system-ui, sans-serif; min-height: 100vh">
+
+<header style="border-bottom: 1px solid #24262B">
+<nav style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="index.html" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #ECEDEF; text-decoration: none">BRADEN FOWLER</a>
+<a href="index.html" style="color: #C9CCD2; text-decoration: none; font-size: 15px">← Back to all Art</a>
+</nav>
+</header>
+
+<main style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 80px; display: flex; flex-direction: column; gap: 72px">
+
+<section class="sec">
+<p style="margin: 0; font-size: 14px; color: #9A9FA8">Art / Props</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 52px; line-height: 1.05">Korean Lantern</h1>
+<p class="why" style="font-size: 17px">A traditional Korean wooden lantern with lattice windows and painted paper panels.</p>
+<img class="img" src="assets/hero.jpg" alt="The wooden lantern on a mossy rock in a dark pine forest, its painted paper panels catching the light" style="margin-top: 8px">
+</section>
+
+<section class="sec">
+<h2 class="h2">Technical specs</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1px; background: #2A2D33; border: 1px solid #2A2D33; border-radius: 12px; overflow: hidden">
+<div class="spec"><span class="cap">Triangles</span><span style="font-size: 22px; font-weight: 600">4,136</span></div>
+<div class="spec"><span class="cap">Texture sets × resolution</span><span style="font-size: 22px; font-weight: 600">1 × 2048²</span></div>
+<div class="spec"><span class="cap">Texel density</span><span style="font-size: 22px; font-weight: 600">10.94 px/cm</span></div>
+<div class="spec"><span class="cap">Engine / renderer</span><span style="font-size: 22px; font-weight: 600">Unreal Engine 5</span></div>
+<div class="spec"><span class="cap">Pipeline</span><span style="font-size: 22px; font-weight: 600">Maya → Photoshop → Substance Painter → UE5</span></div>
+<div class="spec"><span class="cap">Time spent</span><span style="font-size: 22px; font-weight: 600">14 hours</span></div>
+</div>
+</section>
+
+<section class="sec">
+<h2 class="h2">High poly → low poly</h2>
+<p class="why">The carved lattice, cut-out characters and roof bevels live in the high poly. The game mesh stays a simple low poly shell, and all of that detail is baked into the normal map.</p>
+<img class="img" src="assets/model.jpg" alt="Three versions of the lantern side by side: grey clay high poly, high poly wireframe, and a much simpler low poly wireframe">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
+<p class="cap" style="text-align: center">High poly (clay)</p>
+<p class="cap" style="text-align: center">High poly wireframe</p>
+<p class="cap" style="text-align: center">Low poly wireframe</p>
+</div>
+</section>
+
+<section class="sec">
+<h2 class="h2">UV layout</h2>
+<p class="why">One texture set. The four window panels and lattice sides share matching shell layouts, and the roof slats are stacked along the top.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px">
+<div class="sec" style="gap: 8px"><img class="img" src="assets/uv.jpg" alt="UV layout of the lantern in 0 to 1 space" style="aspect-ratio: 1 / 1"><p class="cap">UV layout</p></div>
+<div class="sec" style="gap: 8px"><img class="img" src="assets/albedo.jpg" alt="Albedo map laid over the same UV space, showing wood grain and painted paper panels" style="aspect-ratio: 1 / 1"><p class="cap">Albedo on the same layout</p></div>
+</div>
+</section>
+
+<section class="sec">
+<h2 class="h2">Texture maps (PBR)</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 16px">
+<div class="sec" style="gap: 8px"><img class="img" src="assets/albedo.jpg" alt="Albedo map" style="aspect-ratio: 1 / 1"><p class="cap">Albedo</p></div>
+<div class="sec" style="gap: 8px"><img class="img" src="assets/normal.jpg" alt="Normal map" style="aspect-ratio: 1 / 1"><p class="cap">Normal</p></div>
+<div class="sec" style="gap: 8px"><img class="img" src="assets/roughness.jpg" alt="Roughness map" style="aspect-ratio: 1 / 1"><p class="cap">Roughness</p></div>
+<div class="sec" style="gap: 8px"><img class="img" src="assets/metallic.jpg" alt="Metallic map, solid black" style="aspect-ratio: 1 / 1"><p class="cap">Metallic (fully non-metal)</p></div>
+<div class="sec" style="gap: 8px"><img class="img" src="assets/ao.jpg" alt="Ambient occlusion map" style="aspect-ratio: 1 / 1"><p class="cap">Ambient occlusion</p></div>
+</div>
+</section>
+
+<section class="sec">
+<h2 class="h2">In scene</h2>
+<p class="why">Lit in a forest environment to show how the wood and paper read under moody, low-key lighting.</p>
+<img class="img" src="assets/render2.jpg" alt="Low angle close-up of the lantern showing the lattice and the painted pine tree on the paper panel">
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px">
+<img class="cover" src="assets/render1-2.jpg" alt="Front view of the lantern on the rock with the forest behind" style="aspect-ratio: 16 / 9">
+<img class="cover" src="assets/render3.jpg" alt="Wide shot of the lantern on the rock in the dark forest" style="aspect-ratio: 16 / 9">
+</div>
+</section>
+
+<section class="sec">
+<h2 class="h2">Process &amp; reflection</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div class="ph" style="flex: 1 1 380px; aspect-ratio: 16 / 10">REFERENCE BOARD</div>
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 14px; font-size: 15px; line-height: 1.6; color: #C9CCD2">
+<p style="margin: 0"><strong style="color: #ECEDEF">Goal:</strong> Learn an efficient way to make stencils for the texturing process.</p>
+<p style="margin: 0"><strong style="color: #ECEDEF">Hardest problem:</strong> Finding a way to pack the UVs efficiently.</p>
+<p style="margin: 0"><strong style="color: #ECEDEF">Feedback received:</strong> —</p>
+<p style="margin: 0"><strong style="color: #ECEDEF">Next time:</strong> Add a very small amount of metalness to all the paper textures, and try a few different lighting scenes.</p>
+</div>
+</div>
+</section>
+
+<nav style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; border-top: 1px solid #24262B; padding-top: 32px">
+<a href="index.html" style="text-decoration: none; color: #C9CCD2; padding: 12px 0">← All Art</a>
+<a href="flashlight.html" style="text-decoration: none; font-weight: 600; padding: 12px 0">Next: Flashlight →</a>
+</nav>
+</main>
+</div>
+</body>
+</html>
